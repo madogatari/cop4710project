@@ -12,10 +12,10 @@ interface NavBarProps {
 
 const NavBar = ({ loggedInUser, onSignUpClicked, onLoginClicked, onLogoutSuccessful }: NavBarProps) => {
     return (
-        <Navbar bg="primary" variant="dark" expand="sm" sticky="top">
+        <Navbar bg="dark" variant="dark" expand="sm" sticky="top">
             <Container>
                 <Navbar.Brand>
-                    Cool Notes App
+                    University of Central Florida
                 </Navbar.Brand>
                 <Navbar.Toggle aria-controls="main-navbar" />
                 <Navbar.Collapse id="main-navbar">

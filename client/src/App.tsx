@@ -8,6 +8,7 @@ import { User } from './models/user';
 import * as NotesApi from "./network/notes_api";
 import NotesPageLoggedInView from './components/NotesPageLoggedInView';
 import NotesPageLoggedOutView from './components/NotesPageLoggedOutView';
+// import bg from "./ucf-masthead.jpg";
 
 function App() {
 
@@ -29,6 +30,10 @@ function App() {
   }, []);
 
   return (
+    // <div style={{
+    //   backgroundImage: `url(${bg})`,
+    //   width: `100%`
+    // }}>
     <div>
       <NavBar
         loggedInUser={loggedInUser}
@@ -36,13 +41,15 @@ function App() {
         onSignUpClicked={() => setShowSignUpModal(true)}
         onLogoutSuccessful={() => setLoggedInUser(null)}
       />
+
       <Container className={styles.notesPage}>
+
         <>
           {loggedInUser
             ? <NotesPageLoggedInView />
             : <NotesPageLoggedOutView />
           }
-        </>
+        </>    
       </Container>
       {showSignUpModal &&
         <SignUpModal
@@ -63,6 +70,7 @@ function App() {
         />
       }
     </div>
+    // </div>
   );
 }
 

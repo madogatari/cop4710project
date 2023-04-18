@@ -39,7 +39,7 @@ const AddEditNoteDialog = ({ noteToEdit, onDismiss, onNoteSaved }: AddEditNoteDi
         <Modal show onHide={onDismiss}>
             <Modal.Header closeButton>
                 <Modal.Title>
-                    {noteToEdit ? "Edit note" : "Add note"}
+                    {noteToEdit ? "Edit Note" : "Add Entry"}
                 </Modal.Title>
             </Modal.Header>
 
@@ -49,7 +49,7 @@ const AddEditNoteDialog = ({ noteToEdit, onDismiss, onNoteSaved }: AddEditNoteDi
                         name="title"
                         label="Title"
                         type="text"
-                        placeholder="Title"
+                        placeholder="Enter the title here."
                         register={register}
                         registerOptions={{ required: "Required" }}
                         error={errors.title}
@@ -57,12 +57,21 @@ const AddEditNoteDialog = ({ noteToEdit, onDismiss, onNoteSaved }: AddEditNoteDi
 
                     <TextInputField
                         name="text"
-                        label="Text"
-                        as="textarea"
-                        rows={5}
-                        placeholder="Text"
+                        label="Category"
+                        type="text"
+                        placeholder="Enter the category of your entry."
                         register={register}
                     />
+
+                    <TextInputField
+                        name="text"
+                        label="Description"
+                        as="textarea"
+                        rows={5}
+                        placeholder="Enter a description here."
+                        register={register}
+                    />
+
                 </Form>
             </Modal.Body>
 

@@ -1,6 +1,11 @@
 const NotesPageLoggedOutView = () => {
     return (
-        <p>Please login to see your notes</p>
+        <p style={{
+            backgroundColor:`#fff`,
+            margin:`25px`,
+            padding:`5px`,
+        }}>
+            Please login to access the university's database.</p>
     );
 }
 

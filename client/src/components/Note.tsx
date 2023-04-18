@@ -15,6 +15,7 @@ interface NoteProps {
 const Note = ({ note, onNoteClicked, onDeleteNoteClicked, className }: NoteProps) => {
     const {
         title,
+        category,
         text,
         createdAt,
         updatedAt,
@@ -40,6 +41,10 @@ const Note = ({ note, onNoteClicked, onDeleteNoteClicked, className }: NoteProps
                         e.stopPropagation();
                     }}/>
                 </Card.Title>
+
+                <Card.Text className={styles.cardText}>
+                    {category}
+                </Card.Text>
 
                 <Card.Text className={styles.cardText}>
                     {text}

@@ -8,6 +8,7 @@ import styleUtils from "../styles/utils.module.css";
 import Note from './Note';
 import AddEditNoteDialog from './AddEditNoteDialog';
 
+
 const NotesPageLoggedInView = () => {
 
     const [notes, setNotes] = useState<NoteModel[]>([]);
@@ -59,12 +60,15 @@ const NotesPageLoggedInView = () => {
         </Row>
 
     return (
+        
         <>
+            
+            
             <Button
                 className={`mb-4 ${styleUtils.blockCenter} ${styleUtils.flexCenter}`}
                 onClick={() => setShowAddNoteDialog(true)}>
                 <FaPlus />
-                Add new note
+                Add New Entry
             </Button>
             {notesLoading && <Spinner animation='border' variant='primary' />}
             {showNotesLoadingError && <p>Something went wrong. Please refresh the page.</p>}
@@ -72,7 +76,7 @@ const NotesPageLoggedInView = () => {
                 <>
                     {notes.length > 0
                         ? notesGrid
-                        : <p>You don't have any notes yet</p>
+                        : <p>You haven't put in any entries yet.</p>
                     }
                 </>
             }
@@ -96,6 +100,7 @@ const NotesPageLoggedInView = () => {
                 />
             }
         </>
+
     );
 }
 

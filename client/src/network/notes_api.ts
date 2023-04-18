@@ -63,6 +63,7 @@ export async function fetchNotes(): Promise<Note[]> {
 
 export interface NoteInput {
     title: string,
+    category?: string,
     text?: string,
 }
 
