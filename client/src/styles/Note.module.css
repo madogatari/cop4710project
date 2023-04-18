@@ -1,16 +1,5 @@
-.notesPage {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.notesGrid {
-    width: 100%;
-    
-}
-
 .noteCard {
-    background-color: rgb(170, 189, 238);
+    background-color: cornsilk;
 }
 
 .cardBody {
