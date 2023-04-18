@@ -34,11 +34,13 @@ export const getNote: RequestHandler = async (req, res, next) => {
 
 interface createNoteBody {
     title?: string,
+    category?: string,
     text?: string,
 }
 
 export const createNote: RequestHandler<unknown, unknown, createNoteBody, unknown> = async (req, res, next ) => {
     const title = req.body.title;
+    const category = req.body.category;
     const text = req.body.text;
 
     try {
@@ -48,6 +50,7 @@ export const createNote: RequestHandler<unknown, unknown, createNoteBody, unknow
 
         const newNote = await NoteModel.create({
             title: title,
+            category: category,
             text: text,
         });
 
@@ -64,12 +67,14 @@ interface updateNoteParams {
 
 interface updateNoteBody {
     title?: string,
+    category?: string,
     text?: string,
 }
 
 export const updateNote: RequestHandler<updateNoteParams, unknown, updateNoteBody, unknown> = async(req, res, next) => {
     const noteId = req.params.noteId;
     const newTitle = req.body.title;
+    const newCategory = req.body.category;
     const newText = req.body.text;
     
     try {
@@ -88,6 +93,7 @@ export const updateNote: RequestHandler<updateNoteParams, unknown, updateNoteBod
         }
 
         note.title = newTitle;
+        note.category = newCategory;
         note.text = newText;
 
         const updatedNote = await note.save();

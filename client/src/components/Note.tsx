@@ -41,10 +41,9 @@ const Note = ({ note, onNoteClicked, onDeleteNoteClicked, className }: NoteProps
                         e.stopPropagation();
                     }}/>
                 </Card.Title>
-
-                <Card.Text className={styles.cardText}>
+                <Card.Title className={styles.cardCategory}>
                     {category}
-                </Card.Text>
+                </Card.Title>
 
                 <Card.Text className={styles.cardText}>
                     {text}

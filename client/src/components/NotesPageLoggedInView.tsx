@@ -66,7 +66,8 @@ const NotesPageLoggedInView = () => {
             
             <Button
                 className={`mb-4 ${styleUtils.blockCenter} ${styleUtils.flexCenter}`}
-                onClick={() => setShowAddNoteDialog(true)}>
+                onClick={() => setShowAddNoteDialog(true)}
+                style ={{marginTop:`20px`}}>
                 <FaPlus />
                 Add New Entry
             </Button>
@@ -76,7 +77,13 @@ const NotesPageLoggedInView = () => {
                 <>
                     {notes.length > 0
                         ? notesGrid
-                        : <p>You haven't put in any entries yet.</p>
+                        : <p style={{ 
+                            backgroundColor:`#fff`,
+                            padding:`5px`,
+                            fontSize: `20px`,
+                            fontWeight:`bold` }}>
+                                You haven't put in any entries yet.
+                            </p>
                     }
                 </>
             }

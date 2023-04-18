@@ -3,8 +3,15 @@
 }
 
 .cardBody {
-    overflow: hidden;
-    mask-image: linear-gradient(180deg, #000 60%, transparent);
+    overflow: auto;
+    /* mask-image: linear-gradient(180deg, #000 60%, transparent); */
+}
+
+.cardCategory {
+    color:#000;
+    font-style: italic;
+    font-size: 16px;
+    text-align: right;
 }
 
 .cardText {

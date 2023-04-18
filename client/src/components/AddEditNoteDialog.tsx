@@ -16,6 +16,7 @@ const AddEditNoteDialog = ({ noteToEdit, onDismiss, onNoteSaved }: AddEditNoteDi
     const { register, handleSubmit, formState: { errors, isSubmitting } } = useForm<NoteInput>({
         defaultValues: {
             title: noteToEdit?.title || "",
+            category: noteToEdit?.category || "",
             text: noteToEdit?.text || "",
         }
     });
@@ -39,7 +40,7 @@ const AddEditNoteDialog = ({ noteToEdit, onDismiss, onNoteSaved }: AddEditNoteDi
         <Modal show onHide={onDismiss}>
             <Modal.Header closeButton>
                 <Modal.Title>
-                    {noteToEdit ? "Edit Note" : "Add Entry"}
+                    {noteToEdit ? "Edit Entry" : "Add Entry"}
                 </Modal.Title>
             </Modal.Header>
 
@@ -56,7 +57,7 @@ const AddEditNoteDialog = ({ noteToEdit, onDismiss, onNoteSaved }: AddEditNoteDi
                     />
 
                     <TextInputField
-                        name="text"
+                        name="category"
                         label="Category"
                         type="text"
                         placeholder="Enter the category of your entry."
