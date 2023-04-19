@@ -54,6 +54,15 @@ const SignUpModal = ({ onDismiss, onSignUpSuccessful }: SignUpModalProps) => {
                         error={errors.email}
                     />
                     <TextInputField
+                        name="school"
+                        label="School"
+                        type="text"
+                        placeholder="School"
+                        register={register}
+                        registerOptions={{ required: "Required" }}
+                        error={errors.school}
+                    />
+                    <TextInputField
                         name="password"
                         label="Password"
                         type="password"

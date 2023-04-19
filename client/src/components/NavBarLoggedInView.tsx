@@ -22,9 +22,16 @@ const NavBarLoggedInView = ({ user, onLogoutSuccessful }: NavBarLoggedInViewProp
     return (
         <>
             <Navbar.Text className="me-2">
-                Signed in as: {user.username}
+                <b>Signed in as: </b> 
+                <span style={{ color:`#fff` }}>{user.username}</span>
             </Navbar.Text>
-            <Button onClick={logout}>Log out</Button>
+
+            <Navbar.Text className="me-2">
+                <b>School: </b>
+                <span style={{ color: `#fff` }}>{user.school}</span>
+            </Navbar.Text>
+
+            <Button onClick={logout}>Log Out</Button>
         </>
     );
 }

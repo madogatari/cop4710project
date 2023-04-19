@@ -30,10 +30,6 @@ function App() {
   }, []);
 
   return (
-    // <div style={{
-    //   backgroundImage: `url(${bg})`,
-    //   width: `100%`
-    // }}>
     <div>
       <NavBar
         loggedInUser={loggedInUser}
@@ -43,7 +39,6 @@ function App() {
       />
 
       <Container className={styles.notesPage}>
-
         <>
           {loggedInUser
             ? <NotesPageLoggedInView />
@@ -70,7 +65,6 @@ function App() {
         />
       }
     </div>
-    // </div>
   );
 }
 

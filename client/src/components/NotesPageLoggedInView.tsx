@@ -60,10 +60,7 @@ const NotesPageLoggedInView = () => {
         </Row>
 
     return (
-        
         <>
-            
-            
             <Button
                 className={`mb-4 ${styleUtils.blockCenter} ${styleUtils.flexCenter}`}
                 onClick={() => setShowAddNoteDialog(true)}

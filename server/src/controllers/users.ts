@@ -21,12 +21,14 @@ export const getAuthenticatedUser: RequestHandler = async (req, res, next) => {
 interface SignUpBody {
     username?: string,
     email?: string,
+    school: string,
     password?: string,
 }
 
 export const signUp: RequestHandler<unknown, unknown, SignUpBody, unknown> = async (req, res, next) => {
     const username = req.body.username;
     const email = req.body.email;
+    const school = req.body.school;
     const passwordRaw = req.body.password;
 
     try {
@@ -51,6 +53,7 @@ export const signUp: RequestHandler<unknown, unknown, SignUpBody, unknown> = asy
         const newUser = await UserModel.create({
             username: username,
             email: email,
+            school: school,
             password: passwordHashed,
         });
 

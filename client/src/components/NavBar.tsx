@@ -15,7 +15,7 @@ const NavBar = ({ loggedInUser, onSignUpClicked, onLoginClicked, onLogoutSuccess
         <Navbar bg="dark" variant="dark" expand="sm" sticky="top">
             <Container>
                 <Navbar.Brand>
-                    University of Central Florida
+                    College Event Website
                 </Navbar.Brand>
                 <Navbar.Toggle aria-controls="main-navbar" />
                 <Navbar.Collapse id="main-navbar">

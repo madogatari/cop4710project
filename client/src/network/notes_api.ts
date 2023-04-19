@@ -20,6 +20,7 @@ export async function getLoggedInUser(): Promise<User> {
 export interface SignUpCredentials {
     username: string,
     email: string,
+    school: string,
     password: string,
 }
 
